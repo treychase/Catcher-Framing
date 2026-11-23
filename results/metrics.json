@@ -1,5 +1,5 @@
 {
-  "built": "2026-11-16",
+  "built": "2026-11-23",
   "synthetic": false,
   "seasons": [
     2025,
@@ -61,10 +61,10 @@
       "n": 149453,
       "strike_rate": 0.3114959217948117,
       "auc": 0.9887660939922596,
-      "log_loss": 0.1259690504908038,
+      "log_loss": 0.12596905049080384,
       "brier": 0.03850861708240327,
       "accuracy": 0.9467457996828434,
-      "mcfadden_r2": 0.7969198722649992
+      "mcfadden_r2": 0.796919872264999
     },
     "oof": {
       "n": 740165,
@@ -83,10 +83,10 @@
       "shadow_pitches": 278976,
       "stolen": 21432,
       "lost": 22843,
-      "p_strike_stolen": 0.37142486838741967,
-      "p_strike_out_of_zone_shadow": 0.14604635546151876,
+      "p_strike_stolen": 0.3714248683874198,
+      "p_strike_out_of_zone_shadow": 0.14604635546151878,
       "p_strike_lost": 0.5695478433835499,
-      "p_strike_in_zone_shadow": 0.8139131906584778,
+      "p_strike_in_zone_shadow": 0.8139131906584779,
       "weight_vs_surprise_stolen": {
         "n": 21432,
         "pearson": 0.5817169077543979,
@@ -106,7 +106,7 @@
       },
       "frame_score_vs_model_all_takes": {
         "n": 87,
-        "pearson": 0.9077850726759347,
+        "pearson": 0.9077850726759348,
         "spearman": 0.8986658890427939
       },
       "top10_overlap": 8,
@@ -124,7 +124,7 @@
       },
       "model": {
         "n": 61,
-        "pearson": 0.41418723495376353,
+        "pearson": 0.41418723495376336,
         "spearman": 0.4556319407720782
       }
     }
